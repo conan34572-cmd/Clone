@@ -22660,8 +22660,8 @@ do
 								end
 							else
 								temp_local_s_2:CreateUI({
-									Title = "RealKid HUB",
-									Subtitle = "Xin Chào Anh Em",
+									Title = "King Cheat Hub",
+									Subtitle = "Nhìn Con Cặc",
 									Backend = {
 										BaseURL = spilled.unresolved_upvalue_v2,
 										WorkerURL = spilled.unresolved_upvalue_v1
@@ -53830,7 +53830,7 @@ do
 												spilled.MainWindow:Notify({
 													Title = "Bắt Đầu Nhập Code",
 													Content = "Vui lòng không tắt Hub. Đang cày code...",
-													Image = "rbxassetid://96220014754961",
+													Image = "rbxassetid://85966014086659",
 													Duration = 3
 												})
 												control_state_805 = 0
@@ -65195,7 +65195,7 @@ do
 										local_value_4783 = argument_431:CreateWindow({
 											Title = argument_432.Title or "UI",
 											Desc = argument_432.SubTitle or "",
-											Image = argument_432.Icon or "rbxassetid://96220014754961"
+											Image = argument_432.Icon or "rbxassetid://85966014086659"
 										})
 										local_value_4783.NewMinimizer = function()
 											local control_state_922 = 1
